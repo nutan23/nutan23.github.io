@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>:root{color-scheme:light}*,*::before,*::after{box-sizing:border-box}body{margin:0}</style>
+<title>Nutan Salunkhe portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* One column; each section has a label column beside its content */
+:root{--bg:#f7f9fb;--fg:#152033;--muted:#566378;--line:#d8dfe8;--card:#fff;--accent:#1f5fd1;--on:#fff;
+--head:'Space Grotesk',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1622;--fg:#e8edf5;--muted:#9eabc0;--line:#27344a;--card:#162032;--accent:#7eabff;--on:#0f1622;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1622;--fg:#e8edf5;--muted:#9eabc0;--line:#27344a;--card:#162032;--accent:#7eabff;--on:#0f1622;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+.wrap{max-width:920px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+nav a{color:var(--muted);text-decoration:none}
+header{background:#14233d;color:#fff;border-radius:16px;padding:56px clamp(22px,5vw,52px);margin-block:20px 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,8vw,72px);letter-spacing:-.02em}
+header p{max-width:58ch;color:#c5d0e3;font-size:18px}
+header .role{color:#8fb6ff;font-size:19px}
+header .btn{color:#fff;border-color:#8fb6ff}
+header .btn.fill{background:#8fb6ff;color:#14233d}
+header a:focus-visible{outline-color:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 40px;padding:0}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.facts strong{display:block;font:700 28px var(--head);color:var(--accent)}
+.facts span{color:var(--muted);font-size:14px}
+#certificates ul{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+#certificates li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;font-weight:600}
+#certificates li span{font-weight:400;margin-top:6px}
+.role{color:var(--accent);font:500 19px var(--head);margin:0 0 8px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{border:1px solid var(--accent);border-radius:6px;padding:9px 18px;text-decoration:none;font-weight:500}
+.btn.fill{background:var(--accent);color:var(--on)}
+section{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px 32px;border-top:1px solid var(--line);padding-block:40px}
+h2{font-size:20px}
+h3{font-size:21px}
+p{margin:8px 0}
+.project{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin-bottom:16px}
+.tech{color:var(--muted);font-size:14px}
+.links{display:flex;gap:18px;font-weight:500;font-size:15px}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px 16px;margin:0}
+dt{font-weight:600}dd{margin:0}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+li span{display:block;color:var(--muted);font-size:14px}
+button{font:500 14px var(--body);background:none;color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:3px 12px;margin-left:8px;cursor:pointer}
+@media (max-width:640px){.facts{grid-template-columns:minmax(0,1fr)}section{grid-template-columns:minmax(0,1fr)}header{padding-block:40px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav>
+<header>
+<p class="role">Computer Engineering student, class of 2027</p>
+<h1>Nutan Salunkhe</h1>
+<p>I build web applications with Flask and Node.js, and I enjoy solving practical problems with Java, Python and SQL. I'm looking to grow as a software developer.</p>
+<div class="actions"><a class="btn fill" href="#projects">See my projects</a><a class="btn" href="https://github.com/nutan23">GitHub</a><a class="btn" href="https://www.linkedin.com/in/nutan-salunkhe-585223312">LinkedIn</a></div>
+</header>
+<div class="facts"><div><strong>9.13</strong><span>CGPA up to Semester VII</span></div><div><strong>4</strong><span>Featured projects</span></div><div><strong>3</strong><span>NPTEL certifications</span></div></div>
+<main>
+<section id="projects"><h2>Projects</h2><div>
+<article class="project"><h3>PlantCareNet</h3><p>AI-powered plant disease detection with treatment recommendations. It combines CNN-based detection, a Groq-powered chatbot, multilingual help, care scheduling and automated reminders.</p><p class="tech">Python, Flask, CNN, MySQL, Groq API, REST APIs, gTTS, APScheduler, HTML, CSS, JavaScript</p><p class="links"><a href="https://plantcare-ai-jse3.onrender.com/">Live demo</a><a href="https://github.com/nutan23/PlantCare-AI">Code</a></p></article>
+<article class="project"><h3>AI Interview Preparation Platform</h3><p>Practice for technical and non-technical interviews. Upload a resume, get AI-generated questions, and receive feedback on your answers.</p><p class="tech">Node.js, Express.js, MySQL, JavaScript, PDF parsing, Mammoth, AI APIs</p><p class="links"><a href="https://ai-interview-platform-2jiq.onrender.com/">Live demo</a><a href="https://github.com/nutan23/AI-Interview-Platform">Code</a></p></article>
+<article class="project"><h3>College Discovery Platform</h3><p>A responsive full-stack platform for searching, filtering and comparing colleges using structured data and API-based integration.</p><p class="tech">Next.js, React, PostgreSQL, Node.js</p><p class="links"><a href="https://college-discovery-platform-steel.vercel.app/">Live demo</a><a href="https://github.com/nutan23/college-discovery-platform">Code</a></p></article>
+<article class="project"><h3>Network Intrusion Detection System</h3><p>A machine learning application that detects and classifies network intrusions using Decision Tree, Random Forest and Extra Trees models, with a dashboard for results and prediction history.</p><p class="tech">Python, Scikit-learn, Pandas, NumPy, HTML, CSS, JavaScript</p></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><dl>
+<dt>Languages</dt><dd>Java, Python</dd>
+<dt>Web</dt><dd>HTML, CSS, JavaScript, React, Next.js</dd>
+<dt>Backend</dt><dd>Flask, Node.js, Express.js</dd>
+<dt>Databases</dt><dd>MySQL, PostgreSQL</dd>
+<dt>Core subjects</dt><dd>Object-oriented programming, data structures and algorithms, DBMS</dd>
+<dt>Tools</dt><dd>Git, GitHub, VS Code, IntelliJ IDEA, Jupyter Notebook</dd>
+</dl></section>
+<section id="education"><h2>Education</h2><ul>
+<li><strong>B.E. in Computer Engineering</strong><span>Pillai HOC College of Engineering and Technology, Rasayani. Expected 2027. CGPA 9.13 (up to Semester VII).</span></li>
+<li><strong>HSC</strong><span>Modern Education Society, Vita. 65.33%</span></li>
+<li><strong>SSC</strong><span>Dharmaraj Vidyalay, Yetgaon. 95.20%</span></li>
+</ul></section>
+<section id="certificates"><h2>Certificates</h2><ul>
+<li><a href="https://drive.google.com/file/d/1yT7Cj6m6PMdGppuJ03ysj-zkuit2pgv9/view?usp=drivesdk">Programming in Java</a><span>NPTEL, January to April 2025</span></li>
+<li><a href="https://drive.google.com/file/d/1feuMIRX5agizvy1D6du7Ih6eDV2EyNiq/view?usp=drivesdk">Data Science for Engineers</a><span>NPTEL, July to September 2025</span></li>
+<li><a href="https://drive.google.com/file/d/1100j8qIXksdCaxAElWgRB9IUjQo4IN56/view?usp=drivesdk">Database Management Systems</a><span>NPTEL, July to September 2025</span></li>
+<li><a href="https://drive.google.com/file/d/1au56Kh9eP6XnBdYMlO7y5IFUsFgLY8n5/view?usp=drivesdk">Participation certificate 1</a><span>View certificate</span></li>
+<li><a href="https://drive.google.com/file/d/14Y0cY1af-FAzv6pQxTcUh8IZJ74vRPUr/view?usp=drivesdk">Participation certificate 2</a><span>View certificate</span></li>
+<li><a href="https://drive.google.com/file/d/1WbKgXMS7uFY38ggiSt-pXVLASoLTrdF4/view?usp=drivesdk">Participation certificate 3</a><span>View certificate</span></li>
+</ul></section>
+<section><h2>Activities</h2><ul>
+<li><a href="https://drive.google.com/file/d/1P52SaYAkJxo042fPMMsurVZAiEMl6KEN/view?usp=drivesdk">GDG On Campus member</a><span>Academic year 2025–26</span></li>
+<li><a href="https://drive.google.com/file/d/1m0W_kozU_Z1mHWoUdL4s4DAup7y3yPkV/view?usp=drivesdk">Job Fair volunteer</a><span>PHCET Job Fair, February 2026</span></li>
+<li><a href="https://drive.google.com/file/d/13PU5nvLFfjIv7mFAL4rImsksFGK_DE_o/view?usp=drivesdk">Technical paper presentation</a><span>Tech Expo 3.0, PHCET, March 2026</span></li>
+<li><a href="https://drive.google.com/file/d/1LAkm9jDw9Yqc0OTWjItTDt-KOKzhZcpp/view?usp=drivesdk">Technical project competition</a><span>Tech Aspiria, PHCET, April 2026</span></li>
+</ul></section>
+<section id="contact"><h2>Contact</h2><div>
+<h3>Let's talk</h3>
+<p>Panvel, Maharashtra</p>
+<p><span id="mail">salunkhenutan6@gmail.com</span><button id="copy" type="button">Copy email</button></p>
+<p class="links"><a href="https://github.com/nutan23">GitHub</a><a href="https://www.linkedin.com/in/nutan-salunkhe-585223312">LinkedIn</a></p>
+</div></section>
+</main>
+</div>
+<script>
+const b=document.getElementById('copy'),m=document.getElementById('mail');
+b.onclick=()=>{const fail=()=>{getSelection().selectAllChildren(m);b.textContent='Selected'};
+navigator.clipboard?navigator.clipboard.writeText(m.textContent).then(()=>b.textContent='Copied',fail):fail()};
+</script>
+</body>
+</html>
